@@ -1,2 +1,0 @@
-# cortina
-palco digital
